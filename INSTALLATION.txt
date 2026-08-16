@@ -1,0 +1,80 @@
+=====================================
+CHICKEN WHOLESALE MIS - QUICK START
+=====================================
+
+STEP 1: INSTALL XAMPP
+---------------------
+1. Download XAMPP from: https://www.apachefriends.org
+2. Install XAMPP to C:\xampp
+3. Open XAMPP Control Panel
+4. Click "Start" on Apache
+5. Click "Start" on MySQL
+
+STEP 2: COPY FILES
+------------------
+1. Copy the entire chicken-mis folder
+2. Paste into: C:\xampp\htdocs\
+3. Final path should be: C:\xampp\htdocs\chicken-mis\
+
+STEP 3: CREATE DATABASE
+-----------------------
+1. Open browser
+2. Go to: http://localhost/phpmyadmin
+3. Click "SQL" tab at the top
+4. Open file: database/schema.sql
+5. Copy ALL content from schema.sql
+6. Paste into the SQL box
+7. Click "Go" button
+8. Wait for success message
+
+STEP 4: LOGIN
+-------------
+1. Open browser
+2. Go to: http://localhost/chicken-mis
+3. Login with:
+   Username: admin
+   Password: admin123
+
+STEP 5: SETUP YOUR BUSINESS
+---------------------------
+1. After login, go to "Capital" page
+2. Set your initial business capital
+3. Go to "Purchases" and add your suppliers
+4. Go to "Sales" and add your customers
+5. Start recording transactions!
+
+TROUBLESHOOTING
+---------------
+Problem: Can't connect to database
+Solution: Make sure MySQL is running in XAMPP Control Panel
+
+Problem: Page not found
+Solution: Check if Apache is running and files are in correct folder
+
+Problem: Login doesn't work
+Solution: Make sure you ran the schema.sql file completely
+
+TIPS
+----
+- Backup your database weekly from phpMyAdmin
+- Set your capital first before recording transactions
+- Record sales and purchases daily
+- Check debtors page weekly
+- Generate reports monthly
+
+DEFAULT LOGIN
+-------------
+Username: admin
+Password: admin123
+
+IMPORTANT: Change your password after first login!
+
+NEED HELP?
+----------
+- All code is commented for easy understanding
+- Read the README.md file for detailed guide
+- Check the code in includes/functions.php for business logic
+
+=====================================
+System is ready to use!
+=====================================

@@ -1,0 +1,38 @@
+<?php
+/**
+ * Database Configuration and Connection
+ * Using MySQLi for database operations
+ * 
+ * INSTRUCTIONS:
+ * 1. Copy this file to database.php
+ * 2. Update the database credentials below
+ * 3. Save and test the connection
+ */
+
+// Database credentials
+define('DB_HOST', 'localhost');      // Database host (usually localhost)
+define('DB_USER', 'root');           // Your database username
+define('DB_PASS', '');               // Your database password
+define('DB_NAME', 'chicken_mis');    // Database name
+
+// Create connection
+$conn = mysqli_connect(DB_HOST, DB_USER, DB_PASS, DB_NAME);
+
+// Check connection
+if (!$conn) {
+    die("Connection failed: " . mysqli_connect_error());
+}
+
+// Set charset to utf8
+mysqli_set_charset($conn, "utf8");
+
+/**
+ * Function to safely close database connection
+ */
+function closeConnection() {
+    global $conn;
+    if ($conn) {
+        mysqli_close($conn);
+    }
+}
+?>
